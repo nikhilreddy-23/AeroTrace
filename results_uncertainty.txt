@@ -1,0 +1,14 @@
+== A. Day-block bootstrap (2000 resamples) of the Random Forest MAE gain vs the strongest baseline, test Jul-Dec 2025 ==
+  bollaram     gain  15.8%  90% interval  11.3 to  20.0  (172 test days)
+  sanathnagar  gain  11.0%  90% interval   4.5 to  16.6  (184 test days)
+  ecil_kapra   gain   7.9%  90% interval   0.6 to  13.9  (177 test days)
+
+== B. Is the burning score only a PM2.5 detector? (evenings 18:00-23:00, 2024-25) ==
+  bollaram     Spearman(burning score, PM2.5 ratio) on ordinary evenings = 0.60; Diwali hours with >=3 PM2.5-matched ordinary hours: n=13, score 0.51 vs matched 0.42
+  sanathnagar  Spearman(burning score, PM2.5 ratio) on ordinary evenings = 0.46; Diwali hours with >=3 PM2.5-matched ordinary hours: n=11, score 0.59 vs matched 0.43
+  ecil_kapra   Spearman(burning score, PM2.5 ratio) on ordinary evenings = 0.62; Diwali hours with >=3 PM2.5-matched ordinary hours: n=15, score 0.31 vs matched 0.37
+
+== C. What-if fit on the full 2024-25 history (traffic tracers -20%) ==
+  bollaram     implied PM2.5 change -0.7 ug/m3 (90% range -0.9 to -0.5); R2 = 0.29
+  sanathnagar  implied PM2.5 change -1.3 ug/m3 (90% range -1.6 to -0.9); R2 = 0.08
+  ecil_kapra   implied PM2.5 change -0.2 ug/m3 (90% range -0.4 to +0.0); R2 = 0.04

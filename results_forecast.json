@@ -1,0 +1,137 @@
+{
+ "bollaram": {
+  "train_rows": 9072,
+  "test_rows": 3008,
+  "test_mean_pm25": 25.9,
+  "metrics": {
+   "persistence": {
+    "MAE": 10.461103723404255,
+    "RMSE": 14.800726423374444,
+    "MAE_skill_vs_persistence_%": 0.0
+   },
+   "same_hour_yesterday": {
+    "MAE": 9.538563829787234,
+    "RMSE": 13.592864210563148,
+    "MAE_skill_vs_persistence_%": 8.8
+   },
+   "hist_gb": {
+    "MAE": 8.202175133580683,
+    "RMSE": 11.177187339660765,
+    "MAE_skill_vs_persistence_%": 21.6
+   },
+   "random_forest": {
+    "MAE": 8.027275328892493,
+    "RMSE": 10.99598526482023,
+    "MAE_skill_vs_persistence_%": 23.3
+   }
+  },
+  "MAE_by_month": {
+   "persistence": {
+    "2025-07": 5.7,
+    "2025-08": 7.0,
+    "2025-09": 8.7,
+    "2025-10": 11.4,
+    "2025-11": 17.2,
+    "2025-12": 19.6
+   },
+   "hist_gb": {
+    "2025-07": 4.2,
+    "2025-08": 6.1,
+    "2025-09": 7.7,
+    "2025-10": 9.8,
+    "2025-11": 11.5,
+    "2025-12": 13.7
+   }
+  }
+ },
+ "sanathnagar": {
+  "train_rows": 12424,
+  "test_rows": 3773,
+  "test_mean_pm25": 33.1,
+  "metrics": {
+   "persistence": {
+    "MAE": 13.713225549960244,
+    "RMSE": 34.342713133961,
+    "MAE_skill_vs_persistence_%": 0.0
+   },
+   "same_hour_yesterday": {
+    "MAE": 11.630135170951498,
+    "RMSE": 30.417085858319457,
+    "MAE_skill_vs_persistence_%": 15.2
+   },
+   "hist_gb": {
+    "MAE": 11.652047436979242,
+    "RMSE": 24.936157206372627,
+    "MAE_skill_vs_persistence_%": 15.0
+   },
+   "random_forest": {
+    "MAE": 10.353983615480885,
+    "RMSE": 22.828628376650155,
+    "MAE_skill_vs_persistence_%": 24.5
+   }
+  },
+  "MAE_by_month": {
+   "persistence": {
+    "2025-07": 6.5,
+    "2025-08": 8.3,
+    "2025-09": 9.0,
+    "2025-10": 20.8,
+    "2025-11": 17.5,
+    "2025-12": 21.8
+   },
+   "hist_gb": {
+    "2025-07": 7.4,
+    "2025-08": 8.4,
+    "2025-09": 8.3,
+    "2025-10": 21.5,
+    "2025-11": 12.5,
+    "2025-12": 10.9
+   }
+  }
+ },
+ "ecil_kapra": {
+  "train_rows": 9085,
+  "test_rows": 3443,
+  "test_mean_pm25": 29.7,
+  "metrics": {
+   "persistence": {
+    "MAE": 4.2032384548358985,
+    "RMSE": 15.029361922859755,
+    "MAE_skill_vs_persistence_%": 0.0
+   },
+   "same_hour_yesterday": {
+    "MAE": 4.937873947139123,
+    "RMSE": 15.499672067961564,
+    "MAE_skill_vs_persistence_%": -17.5
+   },
+   "hist_gb": {
+    "MAE": 3.9755191177317535,
+    "RMSE": 11.79823274163437,
+    "MAE_skill_vs_persistence_%": 5.4
+   },
+   "random_forest": {
+    "MAE": 3.8724972155549944,
+    "RMSE": 11.64272086391391,
+    "MAE_skill_vs_persistence_%": 7.9
+   }
+  },
+  "MAE_by_month": {
+   "persistence": {
+    "2025-07": 7.1,
+    "2025-08": 4.6,
+    "2025-09": 2.6,
+    "2025-10": 5.7,
+    "2025-11": 1.6,
+    "2025-12": 3.4
+   },
+   "hist_gb": {
+    "2025-07": 5.6,
+    "2025-08": 4.1,
+    "2025-09": 2.9,
+    "2025-10": 5.9,
+    "2025-11": 2.2,
+    "2025-12": 2.9
+   }
+  }
+ }
+}

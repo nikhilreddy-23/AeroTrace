@@ -1,0 +1,408 @@
+{
+ "bollaram": {
+  "pm25": {
+   "missing": 14858,
+   "range": 0,
+   "stuck": 43,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 78.8
+  },
+  "pm10": {
+   "missing": 13690,
+   "range": 0,
+   "stuck": 0,
+   "spike": 11,
+   "consistency": 0,
+   "passed_%": 80.5
+  },
+  "no": {
+   "missing": 10131,
+   "range": 0,
+   "stuck": 0,
+   "spike": 96,
+   "consistency": 0,
+   "passed_%": 85.4
+  },
+  "no2": {
+   "missing": 9593,
+   "range": 0,
+   "stuck": 0,
+   "spike": 118,
+   "consistency": 0,
+   "passed_%": 86.2
+  },
+  "nox": {
+   "missing": 8741,
+   "range": 0,
+   "stuck": 74,
+   "spike": 122,
+   "consistency": 0,
+   "passed_%": 87.3
+  },
+  "nh3": {
+   "missing": 9593,
+   "range": 0,
+   "stuck": 0,
+   "spike": 125,
+   "consistency": 0,
+   "passed_%": 86.2
+  },
+  "so2": {
+   "missing": 10322,
+   "range": 0,
+   "stuck": 0,
+   "spike": 154,
+   "consistency": 0,
+   "passed_%": 85.1
+  },
+  "co": {
+   "missing": 8628,
+   "range": 0,
+   "stuck": 346,
+   "spike": 451,
+   "consistency": 0,
+   "passed_%": 86.6
+  },
+  "o3": {
+   "missing": 8683,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 87.6
+  },
+  "benzene": {
+   "missing": 6621,
+   "range": 0,
+   "stuck": 9708,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 76.7
+  },
+  "toluene": {
+   "missing": 6621,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 90.6
+  },
+  "xylene": {
+   "missing": 6621,
+   "range": 0,
+   "stuck": 133,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 90.4
+  },
+  "temp": {
+   "missing": 6713,
+   "range": 89,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 90.3
+  },
+  "rh": {
+   "missing": 6708,
+   "range": 0,
+   "stuck": 439,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.8
+  },
+  "ws": {
+   "missing": 23275,
+   "range": 1,
+   "stuck": 267,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 66.5
+  },
+  "wd": {
+   "missing": 6815,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 90.3
+  },
+  "bp": {
+   "missing": 6807,
+   "range": 1,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 90.3
+  },
+  "sr": {
+   "missing": 6668,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 90.5
+  }
+ },
+ "sanathnagar": {
+  "pm25": {
+   "missing": 904,
+   "range": 0,
+   "stuck": 813,
+   "spike": 291,
+   "consistency": 0,
+   "passed_%": 97.1
+  },
+  "no": {
+   "missing": 4988,
+   "range": 0,
+   "stuck": 1252,
+   "spike": 143,
+   "consistency": 0,
+   "passed_%": 90.6
+  },
+  "no2": {
+   "missing": 5058,
+   "range": 0,
+   "stuck": 1222,
+   "spike": 129,
+   "consistency": 0,
+   "passed_%": 90.6
+  },
+  "nox": {
+   "missing": 2330,
+   "range": 0,
+   "stuck": 1334,
+   "spike": 421,
+   "consistency": 0,
+   "passed_%": 94.0
+  },
+  "so2": {
+   "missing": 4797,
+   "range": 0,
+   "stuck": 0,
+   "spike": 44,
+   "consistency": 0,
+   "passed_%": 92.9
+  },
+  "co": {
+   "missing": 2359,
+   "range": 0,
+   "stuck": 52,
+   "spike": 69,
+   "consistency": 0,
+   "passed_%": 96.4
+  },
+  "o3": {
+   "missing": 5697,
+   "range": 0,
+   "stuck": 1240,
+   "spike": 73,
+   "consistency": 0,
+   "passed_%": 89.7
+  },
+  "benzene": {
+   "missing": 7693,
+   "range": 0,
+   "stuck": 13773,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 68.5
+  },
+  "toluene": {
+   "missing": 7706,
+   "range": 0,
+   "stuck": 2776,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 84.6
+  },
+  "xylene": {
+   "missing": 7693,
+   "range": 0,
+   "stuck": 2582,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 84.9
+  },
+  "temp": {
+   "missing": 33,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 100.0
+  },
+  "rh": {
+   "missing": 28,
+   "range": 0,
+   "stuck": 3116,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 95.4
+  },
+  "ws": {
+   "missing": 26,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 100.0
+  },
+  "wd": {
+   "missing": 42,
+   "range": 0,
+   "stuck": 2,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 99.9
+  },
+  "bp": {
+   "missing": 1055,
+   "range": 0,
+   "stuck": 20,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 98.4
+  },
+  "sr": {
+   "missing": 30,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 100.0
+  }
+ },
+ "ecil_kapra": {
+  "pm25": {
+   "missing": 11722,
+   "range": 0,
+   "stuck": 495,
+   "spike": 14,
+   "consistency": 0,
+   "passed_%": 82.6
+  },
+  "pm10": {
+   "missing": 11939,
+   "range": 0,
+   "stuck": 0,
+   "spike": 25,
+   "consistency": 0,
+   "passed_%": 83.0
+  },
+  "no": {
+   "missing": 7896,
+   "range": 0,
+   "stuck": 1451,
+   "spike": 49,
+   "consistency": 0,
+   "passed_%": 86.6
+  },
+  "no2": {
+   "missing": 7807,
+   "range": 0,
+   "stuck": 168,
+   "spike": 1,
+   "consistency": 0,
+   "passed_%": 88.6
+  },
+  "nox": {
+   "missing": 17938,
+   "range": 0,
+   "stuck": 194,
+   "spike": 48,
+   "consistency": 0,
+   "passed_%": 74.1
+  },
+  "nh3": {
+   "missing": 8087,
+   "range": 0,
+   "stuck": 166,
+   "spike": 1,
+   "consistency": 0,
+   "passed_%": 88.2
+  },
+  "so2": {
+   "missing": 17755,
+   "range": 0,
+   "stuck": 0,
+   "spike": 39,
+   "consistency": 0,
+   "passed_%": 74.6
+  },
+  "co": {
+   "missing": 7920,
+   "range": 0,
+   "stuck": 0,
+   "spike": 5,
+   "consistency": 0,
+   "passed_%": 88.7
+  },
+  "o3": {
+   "missing": 7919,
+   "range": 0,
+   "stuck": 47,
+   "spike": 2,
+   "consistency": 0,
+   "passed_%": 88.6
+  },
+  "benzene": {
+   "missing": 7491,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.3
+  },
+  "toluene": {
+   "missing": 7524,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.3
+  },
+  "temp": {
+   "missing": 7385,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.5
+  },
+  "rh": {
+   "missing": 7418,
+   "range": 0,
+   "stuck": 227,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.1
+  },
+  "ws": {
+   "missing": 7366,
+   "range": 0,
+   "stuck": 239,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.2
+  },
+  "wd": {
+   "missing": 7381,
+   "range": 0,
+   "stuck": 239,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.1
+  },
+  "sr": {
+   "missing": 7395,
+   "range": 0,
+   "stuck": 0,
+   "spike": 0,
+   "consistency": 0,
+   "passed_%": 89.5
+  }
+ }
+}

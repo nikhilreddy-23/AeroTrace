@@ -1,0 +1,49 @@
+
+== 1. NAIVE ALERT vs GATED ALERT (hourly PM2.5, whole 2024-25) ==
+station        raw>=120 (Poor+)  gate removed  raw>250 (Severe)  gate removed
+bollaram                      0             0                 0             0
+sanathnagar                 416           239               278           235
+ecil_kapra                   11             1                 5             0
+
+== 2. FORECAST vs BEST BASELINE; alert metrics at target >= 60 ug/m3 ==
+
+bollaram: test rows 3008, events (target>=60): 336; strongest baseline = same_hour_yesterday (MAE 9.54)
+  method                 MAE gated vs best base  MAE raw tgt precision  recall    F1
+  persistence                10.46        -9.7%        10.46      0.49    0.48  0.49
+  same_hour_yesterday         9.54         0.0%         9.54      0.62    0.61  0.62
+  random_forest               8.03        15.8%         8.03      0.84    0.32  0.46
+  hist_gb                     8.20        14.0%         8.20      0.82    0.32  0.46
+
+sanathnagar: test rows 3773, events (target>=60): 587; strongest baseline = same_hour_yesterday (MAE 11.63)
+  method                 MAE gated vs best base  MAE raw tgt precision  recall    F1
+  persistence                13.71       -17.9%        13.93      0.49    0.45  0.47
+  same_hour_yesterday        11.63         0.0%        11.85      0.65    0.63  0.64
+  random_forest              10.35        11.0%        10.57      0.63    0.69  0.66
+  hist_gb                    11.65        -0.2%        11.86      0.62    0.64  0.63
+
+ecil_kapra: test rows 3443, events (target>=60): 24; strongest baseline = persistence (MAE 4.20)
+  method                 MAE gated vs best base  MAE raw tgt precision  recall    F1
+  persistence                 4.20         0.0%         4.20      0.04    0.04  0.04
+  same_hour_yesterday         4.94       -17.5%         4.94      0.07    0.08  0.08
+  random_forest               3.87         7.9%         3.87      0.00    0.00  0.00
+  hist_gb                     3.98         5.4%         3.98      0.08    0.04  0.05
+
+== 3. CAUSAL SPIKE RULE: does it delete real episode starts? ==
+bollaram      causal PM2.5 'spike' hours: 0; of which PM2.5 stayed >=60 for the next 3 h (looks like a real episode, not a blip): 0
+sanathnagar   causal PM2.5 'spike' hours: 72; of which PM2.5 stayed >=60 for the next 3 h (looks like a real episode, not a blip): 25
+ecil_kapra    causal PM2.5 'spike' hours: 3; of which PM2.5 stayed >=60 for the next 3 h (looks like a real episode, not a blip): 3
+
+== 4. LOCAL vs REGIONAL episodes (PM2.5 >= 1.5x own same-hour norm) ==
+hours with >=2 valid stations: 16572; hours with >=1 elevated: 4195
+  local (1 station elevated): 2562   regional (>=2 elevated): 1633   all 3 elevated: 99
+  which station is elevated alone: {'bollaram': 1249, 'sanathnagar': 991, 'ecil_kapra': 322}
+
+(Bhogi is checked at dawn, when its bonfires burn, in run_alerts.py -> results_alerts.txt)
+
+== 5. SOURCELENS on festival evenings (18:00-23:00). Mean evidence score for burning; control = other evenings, same year, +-15 days ==
+  bollaram    Diwali 2024 (31 Oct/1 Nov)       burning score 0.77 (control 0.39) | PM2.5 1.94x vs 1.53x | CO 1.38x vs 2.38x | n=7
+  bollaram    Diwali 2025 (20/21 Oct)          burning score 0.20 (control 0.27) | PM2.5 1.81x vs 1.56x | CO 0.86x vs 1.00x | n=6
+  sanathnagar Diwali 2024 (31 Oct/1 Nov)       burning score 0.53 (control 0.38) | PM2.5 5.26x vs 2.16x | CO 1.08x vs 1.06x | n=9
+  sanathnagar Diwali 2025 (20/21 Oct)          burning score 0.44 (control 0.32) | PM2.5 8.55x vs 1.42x | CO 1.03x vs 1.17x | n=10
+  ecil_kapra  Diwali 2024 (31 Oct/1 Nov)       burning score 0.59 (control 0.33) | PM2.5 5.34x vs 1.09x | CO 1.68x vs 1.48x | n=12
+  ecil_kapra  Diwali 2025 (20/21 Oct)          burning score 0.34 (control 0.27) | PM2.5 2.95x vs 1.09x | CO 1.33x vs 1.18x | n=12
